@@ -1,3 +1,11 @@
+Welcome to Michelle's Portfolio! Review the content for data analytics & information science projects I've done over the years.
+
+
+
+
+
+***************** READ ME FROM WEBSITE TEMPLATE *****************
+
 Phantom by HTML5 UP
 html5up.net | @ajlkn
 Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
